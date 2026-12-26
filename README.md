@@ -34,3 +34,7 @@ Made in 48 hours at a hackathon. I worked on the admin panel, the emergency aler
 ## What I'm learning
 
 <img src="./assets/album-en.svg" width="100%" alt="Four Cisco Networking Academy courses in 2026: Introduction to Networks (CCNA), Introduction to Cybersecurity, Endpoint Security, Network Defense">
+
+## Activity
+
+<img src="./assets/activity-en.svg" width="100%" alt="Contributions in the last year on GitHub">

@@ -34,3 +34,7 @@ Hecha en 48 horas en un hackatón. Trabajé en el panel de administración, las 
 ## Lo que estoy aprendiendo
 
 <img src="./assets/album-es.svg" width="100%" alt="Cuatro cursos de Cisco Networking Academy en 2026: Introducción a las redes (CCNA), Introducción a la ciberseguridad, Seguridad de terminales, Defensa de la red">
+
+## Actividad
+
+<img src="./assets/activity-es.svg" width="100%" alt="Contribuciones en el último año en GitHub">
