@@ -1,46 +1,36 @@
-## Engineer
+<img src="./assets/header-en.svg" width="100%" alt="Luana Barrientos. Backend developer: Java, Spring Boot, PostgreSQL. Learning cybersecurity">
 
-<div align="center">
+<img src="./assets/about-en.svg" width="100%" alt="I build the part of the software nobody sees: the API, the database and the rules behind them. Systems Engineering student at UTP, Ica, Peru. Goal: work in cybersecurity">
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=luaaa7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281113833%3Fu%3D33f7c8d468be73a488962231f8ef927bdffff7fb%26v%3D4" alt="luaaa7 hero visual" />
-</p>
+**Hi, I'm Luana.** In 2026 I worked on software for dentists, a mining supplier and older adults in my city. I mostly take care of the API, the database and the rules behind them.
 
-</div>
+**Email:** [luana.gabriela.iam@gmail.com](mailto:luana.gabriela.iam@gmail.com)
 
-## How I work
+<!-- LinkedIn: replace the address and move this line out of the comment.
+**LinkedIn:** [YOUR-USERNAME](https://www.linkedin.com/in/YOUR-USERNAME)
+-->
 
-> Building useful things and learning in public.
+English · [Español](./README.es.md)
 
-- 👥 **3** followers · **5** following
 
-*Small, useful work over vague claims.*
+## What I've built
 
-## Selected interfaces
+<a href="https://github.com/Luaaa7/OdontoSystem"><img src="./assets/ticket-odonto-en.svg" width="100%" alt="OdontoSystem"></a>
 
-<table>
-<tr><td width="32%"><b><a href="https://github.com/Luaaa7/Luaaa7">Luaaa7</a></b></td><td>My GitHub profile<br/><sub>open source · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Luaaa7/OdontoSystem">OdontoSystem</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Java · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Luaaa7/cafeteria-frontend">cafeteria-frontend</a></b></td><td>A selected project from this GitHub profile.<br/><sub>HTML · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Luaaa7/TallerCafeteria">TallerCafeteria</a></b></td><td>Pagina Web de Taller<br/><sub>open source · 0 stars</sub></td></tr>
-</table>
+A dental booking marketplace for the province of Ica. The API has 117 endpoints and 598 automated tests, and runs on PostgreSQL with PostGIS and Redis. [Backend](https://github.com/Luaaa7/OdontoSystem) · [Web app](https://github.com/Nickssssss-del/Frontend_OdontoSystem)
 
-## Frontend toolkit
+<a href="https://github.com/Luaaa7/genlogs-backend"><img src="./assets/ticket-genlogs-en.svg" width="100%" alt="GenLogs"></a>
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+It takes a mining supplier from quote to purchase order. I designed the database and worked on the client portal, the dispatch notices and the permissions for each role. [Backend](https://github.com/Luaaa7/genlogs-backend) · [Frontend](https://github.com/Luaaa7/genlogs-frontend)
 
-## Craft notes
+<a href="https://github.com/Nickssssss-del/kuna"><img src="./assets/ticket-kuna-en.svg" width="100%" alt="Kuna"></a>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/highlights?username=luaaa7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281113833%3Fu%3D33f7c8d468be73a488962231f8ef927bdffff7fb%26v%3D4" alt="luaaa7 highlights visual" />
-</p>
+Made in 48 hours at a hackathon. I worked on the admin panel, the emergency alerts that reach nearby neighbors and the AI assistant. [Repository](https://github.com/Nickssssss-del/kuna)
 
-<p><b>luaaa7</b> is shipping 4 public projects with 0 stars of proof.</p>
+## What I use
 
-## Let’s build something
+<img src="./assets/stack-en.svg" width="100%" alt="Backend: Java, Spring Boot, Spring Security, Hibernate. Databases: PostgreSQL, Supabase, Redis, MySQL, MongoDB. Frontend: React, TypeScript, JavaScript, HTML and CSS. Tools: Git, GitHub Actions, Linux">
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=luaaa7&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F281113833%3Fu%3D33f7c8d468be73a488962231f8ef927bdffff7fb%26v%3D4" alt="luaaa7 social visual" />
-</p>
+## What I'm learning
 
-<a href="https://github.com/luaaa7">GitHub</a>
+<img src="./assets/album-en.svg" width="100%" alt="Four Cisco Networking Academy courses in 2026: Introduction to Networks (CCNA), Introduction to Cybersecurity, Endpoint Security, Network Defense">
